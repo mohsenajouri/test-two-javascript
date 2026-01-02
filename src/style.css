@@ -55,13 +55,7 @@
     margin-top: 8px;
   }
 }
-p {
-  background-color: red;
-}
-.p {
-  width: min-content;
-  background-color: red;
-}
+
 
 .book-container {
   width: 84px;
@@ -83,3 +77,32 @@ p {
     margin-top: 10px;
   }
 }
+
+.store-container{
+  width: 84px;
+  height: 84px;
+  text-align: center;
+  background-color: red;
+  margin: 0 auto;
+ .store-image{
+  width: 100%;
+  height: 100%;
+outline-style:solid;
+outline-width:2px;
+outline-color:purple;
+outline-offset:3px;
+border-radius: 100%;
+margin-top: 15px;
+
+
+ }
+ img{
+  width: 100%;
+  border-radius: 100%;
+ }
+ .store-title{
+margin-top: 8px;
+ }
+
+}
+
