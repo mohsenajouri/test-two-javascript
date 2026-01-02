@@ -1,0 +1,85 @@
+.parent {
+  width: 250px;
+  height: 250px;
+  font-size: 5px;
+  background-color: red;
+  border: 5px solid yellow;
+  outline-width: 3px;
+  outline-style: dotted;
+  outline-color: blueviolet;
+  outline-offset: 10px;
+  margin: 100px auto;
+  border-radius: 100%;
+}
+.image {
+  width: fit-content;
+  margin: auto;
+  img {
+    border: 1px solid gray;
+    outline: 2px solid blueviolet;
+    outline-offset: 2px;
+    border-radius: 100%;
+  }
+  .text {
+    width: fit-content;
+    margin-left: auto;
+    font-size: 11px;
+  }
+  .gym {
+    width: fit-content;
+    margin: auto;
+  }
+}
+
+.story-container {
+  margin: 0 auto;
+  width: 84px;
+  height: 84px;
+  text-align: center;
+  .story_image {
+    width: 100%;
+    height: 100%;
+    border-radius: 100%;
+    background-color: red;
+    outline-width: 2px;
+    outline-style: solid;
+    outline-color: purple;
+    outline-offset: 3px;
+    img {
+      width: 100%;
+      border-radius: 100%;
+    }
+  }
+
+  .title {
+    margin-top: 8px;
+  }
+}
+p {
+  background-color: red;
+}
+.p {
+  width: min-content;
+  background-color: red;
+}
+
+.book-container {
+  width: 84px;
+  height: 84px;
+  margin: auto;
+  text-align: center;
+ margin-top: 10px;
+  .book-image {
+    width: 100%;
+    height: 100%;
+  }
+  img {
+    outline: 3px solid blueviolet;
+    outline-offset: 3px;
+    border-radius: 100%;
+    width: 100%;
+  }
+  .book-title {
+    margin-top: 10px;
+  }
+}
